@@ -1,5 +1,6 @@
-package mission;
+package AutomationTest.mission.pages;
 
+import AutomationTest.mission.base.BasePage;
 import org.openqa.selenium.support.PageFactory;
 
 public class SamplePage extends BasePage {
